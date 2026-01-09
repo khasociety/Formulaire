@@ -51,6 +51,19 @@
                 <input type="checkbox" name="langue" ><label for="Francais">FR</label>
                 <input type="checkbox" name="langue" ><label for="Englais"></label>Englais<br><br>
 
+                <label for="plat">Plat préféré :</label>
+
+                <select name="plat_prefere" id="plat" required>
+                    <option value="">-- Choisissez votre plat --</option>
+                    <option value="thieboudienne">Thiéboudiène</option>
+                    <option value="yassa_poulet">Yassa poulet</option>
+                    <option value="yassa_poisson">Yassa poisson</option>
+                    <option value="mafe">Mafé</option>
+                    <option value="soupe_kandia">Soupe Kandia</option>
+                    <option value="domoda">Domoda</option>
+                    <option value="ceebu_yapp">Ceebu Yapp</option>
+                </select><br><br>
+
                 <label for="situationMatri">Situation Matrimonial:</label>
                 <select name="situationMatri" id="situationMatri">
                     <option >Marie(e)</option>
