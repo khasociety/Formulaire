@@ -4,44 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulaire</title>
-    <style>
-        body{
-            background:url('./body.png');
-            background-size:cover;
-            background-repeat:no-repeat;
-            background-position: center;
-            background-attachment: fixed;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            color: black;
-            max-width: 100vw;
-            padding: 20px;
-            font-family: impact;
-        }
-        section{
-            display:flex;
-            width:400px;
-            justify-content:center;
-            align-items:center;
-            margin:40px auto;
-            gap:20px;
-            border:1px solid grey;
-            background-color:white;
-            border-radius:10px;
-            padding:20px;
-        }
-        .submit{
-            background-color:grey;
-            border-radius:10px;
-            padding:10px;
-
-        }
-        input{
-            border-radius:10px;
-        }
-
-    </style>
 </head>
 <body>
     <section id = "formulaire">
@@ -100,7 +62,7 @@
                     <option value="soupe_kandia">Soupe Kandia</option>
                     <option value="domoda">Domoda</option>
                     <option value="ceebu_yapp">Ceebu Yapp</option>
-                </select><br><br>
+                </select><br><br>C:\xampp\htdocs\test
 
                 <label for="situationMatri">Situation Matrimonial:</label>
                 <select name="situationMatri" id="situationMatri">
@@ -108,8 +70,8 @@
                     <option >Celibataire</option>
                     <option >Veuf (ve)</option>
                 </select><br><br>
-                <input type="submit" class = "submit" value="Envoyer 📩">
-                <input type="submit" class = "submit" value="Annuler ❌">
+                <input type="submit" id = "submit" value="Envoyer 📩">
+                <input type="submit" id = "submit" value="Annuler ❌">
             </form>
         </section>
 </body>
