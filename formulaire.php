@@ -46,9 +46,9 @@
 <body>
     <section id = "formulaire">
             <h2 id = "tform"></h2>
-            <form action="" method="POST">
+            <form action="traiterform.php" method="POST" enctype="multipart/form-data">
 
-                <label for="number">Numero:</label>
+                <label for="note">Numero:</label>
                 <input type="number" id="note" name="note" min = "0" max = "20" step = "0.5" required><br><br>
 
                 <label for="nom">Nom:</label>
@@ -80,14 +80,15 @@
                
                 <label for="Sexe">Sexe:</label>
                 <label for="Masculin">M:</label>
-                 <input type="radio" name="sexe" id="masulin">
+                 <input type="radio" name="sexe" id="masulin" value="Homme">
                  <label for="Feminin">F:</label>
-                 <input type="radio" name="sexe" id="feminin"> <br><br>
+                 <input type="radio" name="sexe" id="feminin" value="Homme"> <br><br>
 
                 <label for="Langue">Langue parlee(s):</label>
-                <input type="checkbox" name="langue" ><label for="wolof">Wolof</label>
-                <input type="checkbox" name="langue" ><label for="Francais">FR</label>
-                <input type="checkbox" name="langue" ><label for="Englais"></label>Englais<br><br>
+                <input type="checkbox" name="langue[]" value="wolof" ><label>WOlof</label>
+                <input type="checkbox" name="langue[]" value="fr"><label>Francais</label>
+                <input type="checkbox" name="langue[]" value="englais"><label>Englais</label>
+                <br><br>
 
                 <label for="plat">Plat préféré :</label>
 
@@ -108,8 +109,12 @@
                     <option >Celibataire</option>
                     <option >Veuf (ve)</option>
                 </select><br><br>
+                <label for="photo">Envoyer votre photo de profil</label>
+                <br><br>
+                <input type="file" name="photo" accept="image/gif, image/jpeg , image/png"><br><br>
+                <input type="hidden" name="MAX_FILE_SIZE" value="1500000000">
                 <input type="submit" class = "submit" value="Envoyer 📩">
-                <input type="submit" class = "submit" value="Annuler ❌">
+                <input type="reset" class = "submit" value="Annuler ❌">
             </form>
         </section>
 </body>
